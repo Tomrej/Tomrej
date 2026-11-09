@@ -76,15 +76,3 @@
 <div align="center">
   <img src="https://leetcard.jacoblin.cool/tomrej?theme=dark&font=ABeeZee" height="220" alt="leet code"  />
 </div>
-
-###
-
-<h3 align="left">🎧   Recently Played :</h3>
-
-###
-
-<div align="center">
-  <a href="https://open.spotify.com/user/31p45ms7h7dd4kepq3xdrtq5t2gm">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=31p45ms7h7dd4kepq3xdrtq5t2gm&count=5" alt="Spotify recently played"  />
-  </a>
-</div>
