@@ -35,7 +35,7 @@
 
 ###
 
-<p align="left">I'm Computer Science student from Czech Republic<br><br>- 🔭 I’m working as Website Administrator and Technical Support Specialist for Bridge of Ukraine<br>- 📚 I'm currently working on Comptia Security+<br>- ⚡ Linux enthusiastic</p>
+<p align="left">I'm Computer Science student from Czech Republic<br><br>- 🔭 I’m working as Website Administrator and Technical Support Specialist for Bridge of Ukraine<br>- 📚 Last finished certification: Comptia Security+<br>- ⚡ Cybersecurity enthusiastic</p>
 
 ###
 
@@ -52,10 +52,6 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" height="40" alt="unrealengine logo"  />
-  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="unity logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="40" alt="blender logo"  />
@@ -63,8 +59,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hugo/hugo-original.svg" height="40" alt="hugo logo"  />
 </div>
 
 ###
